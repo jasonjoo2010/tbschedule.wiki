@@ -13,7 +13,8 @@ git clone git@github.yoloho.com:dop/tbschedule.git
 
 ## war包
 ### 直接下载
-[tbschedule-console-3.3.3.2.war](/uploads/c83aa862a66f56994ea0d8b70bd3a143/tbschedule-console-3.3.3.2.war)
+[tbschedule-console-3.3.4.0.war.zip](https://github.com/jasonjoo2010/tbschedule/files/2720504/tbschedule-console-3.3.4.0.war.zip)
+
 ### 或自行编译
 ```
 git clone git@github.yoloho.com:dop/tbschedule.git
@@ -21,10 +22,11 @@ cd tbschedule
 mvn compile package -DskipTests
 cd tbschedule-console/target/
 ls -l tbschedule-console-3.3.3.2.war
--rw-r--r--  1 hblzxsj  staff  6578359 Mar 15 12:31 tbschedule-console-3.3.3.2.war
+-rw-r--r--  1 hblzxsj  staff  6578359 Mar 15 12:31 tbschedule-console-3.3.4.0.war
 ```
+
 ## tomcat一键运行包
-下载[19999.tar.gz](/uploads/3f7b772c12418b43e73ada65d915bc59/19999.tar.gz)
+下载[19999.zip](https://github.com/jasonjoo2010/tbschedule/files/2720529/19999.zip)
 执行  
 ```
 tar zxf 19999.tar.gz
